@@ -6,3 +6,13 @@ shared-backup/
 .env.test
 searxng/settings.yml
 searxng/uwsgi*
+
+# Local/private InsightsLM state
+.env.*
+INSIGHTSLM_LOGIN.txt
+INSIGHTSLM_HANDOFF.md
+*.pre-insightslm
+insights-lm-local-package/
+supabase/
+watch_insightslm.sh
+setup_insightslm_local.py
