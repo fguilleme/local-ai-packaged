@@ -495,6 +495,9 @@ services:
     restart: unless-stopped
     extra_hosts:
     - host.docker.internal:host-gateway
+    networks:
+    - default
+    - supabase_backend
   coqui-tts:
     image: ghcr.io/coqui-ai/tts
     container_name: coqui-tts
@@ -525,3 +528,7 @@ services:
     - ASR_MODEL_PATH=/data/whisper
     volumes:
     - whisper_cache:/data/whisper
+networks:
+  supabase_backend:
+    external: true
+    name: localai_default
