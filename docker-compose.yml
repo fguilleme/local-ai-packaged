@@ -523,7 +523,7 @@ services:
     ports:
     - 127.0.0.1:9002:9000
     environment:
-    - ASR_MODEL=${WHISPER_MODEL:-base}
+    - ASR_MODEL=${WHISPER_MODEL:-large-v3-turbo}
     - ASR_ENGINE=${WHISPER_ENGINE:-faster_whisper}
     - ASR_MODEL_PATH=/data/whisper
     volumes:
