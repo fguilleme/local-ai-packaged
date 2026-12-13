@@ -2,9 +2,7 @@ services:
   flowise:
     ports:
       - 127.0.0.1:3001:3001
-  open-webui:
-    ports:
-      - 127.0.0.1:18080:8080
+
   n8n:
     ports:
       - 192.168.1.36:5678:5678

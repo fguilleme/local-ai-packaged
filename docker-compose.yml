@@ -4,7 +4,7 @@ volumes:
   n8n_storage: null
   ollama_storage: null
   qdrant_storage: null
-  open-webui: null
+
   flowise: null
   caddy-data: null
   caddy-config: null
@@ -69,16 +69,7 @@ services:
     volumes:
     - ~/.flowise:/root/.flowise
     entrypoint: /bin/sh -c "sleep 3; flowise start"
-  open-webui:
-    image: ghcr.io/open-webui/open-webui:main
-    restart: unless-stopped
-    container_name: open-webui
-    expose:
-    - 8080/tcp
-    extra_hosts:
-    - host.docker.internal:host-gateway
-    volumes:
-    - open-webui:/app/backend/data
+
   n8n-import:
     image: n8nio/n8n:latest
     environment: *id001
