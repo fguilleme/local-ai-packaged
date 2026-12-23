@@ -28,8 +28,6 @@ x-n8n:
   - N8N_ENCRYPTION_KEY
   - N8N_USER_MANAGEMENT_JWT_SECRET
   - WEBHOOK_URL=${N8N_HOSTNAME:+https://}${N8N_HOSTNAME:-http://localhost:5678}
-  - OLLAMA_HOST=host.docker.internal:11434
-  - OLLAMA_BASE_URL=http://host.docker.internal:11434
   - NODES_EXCLUDE=[]
 x-ollama:
   image: ollama/ollama:latest
@@ -98,8 +96,6 @@ services:
     - N8N_PROTOCOL=http
     - N8N_SECURE_COOKIE=false
     - N8N_EDITOR_BASE_URL=http://192.168.1.36:5678
-    - OLLAMA_HOST=host.docker.internal:11434
-    - OLLAMA_BASE_URL=http://host.docker.internal:11434
     - NODES_EXCLUDE=[]
     container_name: n8n
     restart: unless-stopped
